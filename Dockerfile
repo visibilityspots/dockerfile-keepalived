@@ -1,4 +1,4 @@
-FROM alpine:3.24.2
+FROM alpine:3.25.0
 
 ENV KEEPALIVED_INTERFACE=eth0
 ENV KEEPALIVED_STATE=BACKUP
@@ -44,7 +44,7 @@ ENV KEEPALIVED_CONF=/etc/keepalived/keepalived.conf
 RUN apk upgrade --no-cache && \
     adduser -S -D -H -s /sbin/nologin keepalived_script; \
     apk add --no-cache \
-      keepalived==2.3.4-r2 \
+      keepalived==2.4.3-r0 \
       envsubst; \
     rm -rf /var/cache/apk/*;
 
