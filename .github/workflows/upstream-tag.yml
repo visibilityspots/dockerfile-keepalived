@@ -1,0 +1,16 @@
+name: upstream-tag
+
+# A merged upstream-bump/* or dependabot/docker/* PR is tagged v<version>-<N> and
+# released. See visibilityspots/github-workflows upstream-tag.yml.
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  tag:
+    uses: visibilityspots/github-workflows/.github/workflows/upstream-tag.yml@main
