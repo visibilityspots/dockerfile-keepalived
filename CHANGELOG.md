@@ -5,6 +5,15 @@ Please refer to the upstream [keepalived changelog](https://github.com/acassen/k
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project follows keepalived versioning.
 
+## [v2.4.3-1] - 2026-12-10
+### :construction_worker: Build System
+- [`27d9906`](https://github.com/visibilityspots/dockerfile-keepalived/commit/27d990634fbdec16671a5f29b528d5f5816586aa) - test pull requests *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+- [`86405cd`](https://github.com/visibilityspots/dockerfile-keepalived/commit/86405cdf3a1e8fcc726a78ac3faf41c57a0f9304) - open a tested PR for each new upstream version *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+- [`c2a0a70`](https://github.com/visibilityspots/dockerfile-keepalived/commit/c2a0a7092a6f305abaf39fc0bd278623d3e7238f) - **deps**: bump keepalived to 2.4.3 *(commit by [@github-actions[bot]](https://github.com/apps/github-actions))*
+- [`9a6581f`](https://github.com/visibilityspots/dockerfile-keepalived/commit/9a6581fba34f8e111989c87306e0b14a17a6358f) - **upstream-watch**: start on Argus' new-version event, no schedule *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+- [`27918d8`](https://github.com/visibilityspots/dockerfile-keepalived/commit/27918d8bc21ff60a7f5bd88bd54c1acfae9951ff) - pass the version Argus saw to upstream-watch *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+
+
 ## [v2.3.4-3] - 2026-10-16
 ### :sparkles: New Features
 - [`c10dc51`](https://github.com/visibilityspots/dockerfile-keepalived/commit/c10dc511ab2c930a7fa9743d60e80d3dcf8b4b15) - **entrypoint**: optional virtual_rules block *(commit by [@visibilityspots](https://github.com/visibilityspots))*
@@ -315,3 +324,4 @@ Initial release
 [v2.3.4-1]: https://github.com/visibilityspots/dockerfile-keepalived/compare/v2.3.4...v2.3.4-1
 [v2.3.4-2]: https://github.com/visibilityspots/dockerfile-keepalived/compare/v2.3.4-1...v2.3.4-2
 [v2.3.4-3]: https://github.com/visibilityspots/dockerfile-keepalived/compare/v2.3.4-2...v2.3.4-3
+[v2.4.3-1]: https://github.com/visibilityspots/dockerfile-keepalived/compare/v2.3.4-3...v2.4.3-1
