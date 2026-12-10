@@ -1,0 +1,25 @@
+name: upstream-watch
+
+# Daily: a new keepalived package or Alpine release becomes a tested pull request. See
+# visibilityspots/github-workflows upstream-watch.yml and .github/upstream-bump.sh.
+on:
+  schedule:
+    - cron: '29 5 * * *'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Force this version (test runs only), see .github/upstream-bump.sh
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+  statuses: write
+
+jobs:
+  watch:
+    uses: visibilityspots/github-workflows/.github/workflows/upstream-watch.yml@main
+    with:
+      name: keepalived
+      version: ${{ inputs.version }}

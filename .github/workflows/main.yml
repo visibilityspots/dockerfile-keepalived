@@ -1,6 +1,8 @@
 name: CI
 
 on:
+  # upstream-tag.yml dispatches this on the tag it creates
+  workflow_dispatch:
   push:
     tags:
       - '*'
