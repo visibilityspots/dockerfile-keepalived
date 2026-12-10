@@ -1,10 +1,9 @@
 name: upstream-watch
 
-# Daily: a new keepalived package or Alpine release becomes a tested pull request. See
+# On a new upstream version: a new keepalived package or Alpine release becomes a tested pull request. See
 # visibilityspots/github-workflows upstream-watch.yml and .github/upstream-bump.sh.
 on:
-  schedule:
-    - cron: '29 5 * * *'
+  # started by Argus when it sees a new upstream version (no schedule: event-driven)
   workflow_dispatch:
     inputs:
       version:

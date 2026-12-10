@@ -177,7 +177,7 @@ Stage  Job ID  Job name  Workflow name           Workflow file               Eve
 
 ## Updates
 
-`upstream-watch` checks every day whether the latest Alpine release ships a newer keepalived package (`.github/upstream-bump.sh`). If so it bumps the `FROM` line, the package pin and `goss.yaml` on a branch, runs the build and `dgoss` test, and opens a pull request with the result. Merging it makes `upstream-tag` tag the merge commit `v<keepalived version>-<N>` and start the release. Closing the PR does nothing.
+When Argus sees a new Alpine release it starts `upstream-watch`, which checks whether that release ships a newer keepalived package (`.github/upstream-bump.sh`). If so it bumps the `FROM` line, the package pin and `goss.yaml` on a branch, runs the build and `dgoss` test, and opens a pull request with the result. Merging it makes `upstream-tag` tag the merge commit `v<keepalived version>-<N>` and start the release. Closing the PR does nothing.
 
 ## License
 
