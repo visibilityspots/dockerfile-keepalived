@@ -7,7 +7,7 @@ updates:
       interval: "weekly"
   # Check for docker image updates
   - package-ecosystem: "docker"
-    directory: "image"
+    directory: "/"
     schedule:
       interval: "weekly"
 

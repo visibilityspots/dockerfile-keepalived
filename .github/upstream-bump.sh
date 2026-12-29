@@ -11,8 +11,8 @@
 #   .github/upstream-bump.sh 3.24.2     a given Alpine release (workflow test runs)
 #   .github/upstream-bump.sh --current  print the version in the repo, change nothing
 #
-# Dependabot does not bump the FROM line here: a new Alpine needs the package pin
-# to move with it, which only this script does.
+# Dependabot also proposes FROM bumps, but never moves the package pin: when a new
+# Alpine needs another keepalived, its PR stays red and this script's PR is the one.
 set -euo pipefail
 
 runtime=${CONTAINER_RUNTIME:-$(command -v docker || command -v podman)}
