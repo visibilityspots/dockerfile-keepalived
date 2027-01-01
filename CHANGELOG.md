@@ -5,6 +5,12 @@ Please refer to the upstream [keepalived changelog](https://github.com/acassen/k
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project follows keepalived versioning.
 
+## [v2.4.3-2] - 2027-01-01
+### :construction_worker: Build System
+- [`32853e5`](https://github.com/visibilityspots/dockerfile-keepalived/commit/32853e5eb320a9c2cc7f27833978aa575d203441) - **upstream-watch**: pass the Gotify token for bump-PR messages *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+- [`41687c0`](https://github.com/visibilityspots/dockerfile-keepalived/commit/41687c049d5013a9528beee84f012db09ef17170) - **dependabot**: look for the Dockerfile in the repo root *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+
+
 ## [v2.4.3-1] - 2026-12-10
 ### :construction_worker: Build System
 - [`27d9906`](https://github.com/visibilityspots/dockerfile-keepalived/commit/27d990634fbdec16671a5f29b528d5f5816586aa) - test pull requests *(commit by [@visibilityspots](https://github.com/visibilityspots))*
@@ -325,3 +331,4 @@ Initial release
 [v2.3.4-2]: https://github.com/visibilityspots/dockerfile-keepalived/compare/v2.3.4-1...v2.3.4-2
 [v2.3.4-3]: https://github.com/visibilityspots/dockerfile-keepalived/compare/v2.3.4-2...v2.3.4-3
 [v2.4.3-1]: https://github.com/visibilityspots/dockerfile-keepalived/compare/v2.3.4-3...v2.4.3-1
+[v2.4.3-2]: https://github.com/visibilityspots/dockerfile-keepalived/compare/v2.4.3-1...v2.4.3-2
